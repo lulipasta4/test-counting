@@ -1,12 +1,12 @@
 {
-  "id": "/test-counting/",
+  "id": "/",
   "name": "Lịch hậu kỳ",
   "short_name": "Hậu kỳ",
   "description": "Quản lý lịch hậu kỳ nhiều dự án phim: 종편, 납품, 체크 và công việc theo ngày.",
   "lang": "vi",
   "dir": "ltr",
-  "start_url": "/test-counting/",
-  "scope": "/test-counting/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#F4EEE6",
@@ -17,19 +17,19 @@
   ],
   "icons": [
     {
-      "src": "/test-counting/icon-192.png",
+      "src": "/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/test-counting/icon-512.png",
+      "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/test-counting/icon-maskable-512.png",
+      "src": "/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
