@@ -330,7 +330,7 @@ render();
  const go=()=>{if(st)return;st=true;setTimeout(()=>sp.classList.add("out"),2000);setTimeout(()=>sp.remove(),2600)};
  (function tr(i){if(i>=ex.length){go();return}const im=new Image(),u="wallpaper/"+m+"."+ex[i];im.onload=()=>{sp.style.backgroundImage="url("+u+")";sp.classList.add("has");go()};im.onerror=()=>tr(i+1);im.src=u})(0);
  setTimeout(go,4000)})();
-if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 </script>
 <script>
 /* ===== SHOT COUNTING: dữ liệu, giao diện ===== */
